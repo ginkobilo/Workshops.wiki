@@ -1,0 +1,3 @@
+- http://setosa.io/ev/
+- http://setosa.io/
+- http://students.brown.edu/seeing-theory/statistical-inference/index.html
