@@ -1,3 +1,2 @@
-Video:
--Network science
+Network science :
 * https://www.youtube.com/channel/UCChGFwngRwtAltHOvVqqr7A
