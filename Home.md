@@ -4,3 +4,4 @@ Subcategories:
 - R tutos
 - Workshop resource
 - Educational/pedagogic resources
+- Exploratory.io tuto
