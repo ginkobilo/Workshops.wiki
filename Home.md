@@ -6,3 +6,4 @@ Subcategories:
 - Educational/pedagogic resources
 - Exploratory.io tuto
 - Computational design tools
+- abmodels /including spatial analysis
