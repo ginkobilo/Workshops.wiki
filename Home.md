@@ -5,3 +5,4 @@ Subcategories:
 - Workshop resource
 - Educational/pedagogic resources
 - Exploratory.io tuto
+- Computational design tools
