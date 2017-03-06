@@ -1,0 +1,4 @@
+- http://www.aviz.fr/~bbach/publicize_vis_2016/
+- https://cscw.acm.org/2017/program/program_content/Proceedings.html
+- social informatics : https://www.springer.com/us/book/9783319137339
+- wsdm : http://www.wsdm-conference.org/2017/proceedings/
