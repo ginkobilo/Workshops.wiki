@@ -7,3 +7,4 @@ Subcategories:
 - Exploratory.io tuto
 - Computational design tools
 - abmodels /including spatial analysis
+- videos
