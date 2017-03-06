@@ -3,3 +3,4 @@ Subcategories:
 - python tutos
 - R tutos
 - Workshop resource
+- Educational/pedagogic resources
