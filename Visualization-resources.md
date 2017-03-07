@@ -1,1 +1,4 @@
 - http://flowingdata.com/2017/01/24/one-dataset-visualized-25-ways/
+- http://vizitcards.cond.org/supp/index.html
+- http://www.aviz.fr/~bbach/publicize_vis_2016/
+- https://www.datamaplab.com/posts/systems-thinking-dashboard-activity-tracker/
