@@ -12,13 +12,21 @@ Open Data portal
 * https://www.datafirst.uct.ac.za/dataportal/index.php/catalog/central
 * http://od4d.com/
 
-Communities
+Communities - Innovation
 * http://www.citi.org.za/citi-blog/
 * http://www.codebridge.org.za/
 * http://geekulcha.com/index.php
 * http://code4ct.com/
 * https://www.mlab.co.za/
 * https://hyperiondev.com/hub/computer-science/intelligence-group-driving-data-science-south-africa/
+
+Communities - Research
+* http://www.opendataresearch.org/project/2013/uct
+* http://www.cssr.uct.ac.za/
+* http://www.samra.co.za/
+* http://www.sanren.ac.za/
+* http://www.ruben.uct.ac.za/
+
 
 Events
 * http://innovationsummit.co.za/
