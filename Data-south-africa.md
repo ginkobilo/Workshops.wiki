@@ -37,3 +37,6 @@ Events
 Social medias
 * https://twitter.com/open_institute
 * https://twitter.com/DimensionData
+
+Data other countries
+* http://opendata.dlab.or.tz/
