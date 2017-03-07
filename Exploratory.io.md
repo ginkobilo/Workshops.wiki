@@ -1,2 +1,3 @@
 - https://exploratory.io/tutorial
 - https://docs.exploratory.io/tutorials/quick-start.html
+- https://blog.exploratory.io/visualizing-geospatial-data-with-your-own-geojson-f96dde0f6296#.brvm7lmde
