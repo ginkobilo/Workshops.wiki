@@ -1,1 +1,13 @@
--
+Generic
+- https://github.com/jadianes/data-science-your-way
+- http://socialmedia-class.org/twittertutorial.html
+- https://www.datacamp.com/getting-started
+- http://analyzecore.com/2017/02/08/twitter-sentiment-analysis-doc2vec/
+- http://www.mecodem.eu/ : open-source tool for simplifying big data analysis and visualization
+
+R
+- https://blog.exploratory.io/creating-geojson-out-of-shapefile-in-r-40bc0005857d#.58ck9h48y
+
+Python
+- https://www.dataquest.io/blog/python-json-tutorial/
+- https://www.kaggle.com/helgejo/titanic/an-interactive-data-science-tutorial/
