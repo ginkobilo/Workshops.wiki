@@ -12,6 +12,9 @@ Open Data portal
 * https://www.datafirst.uct.ac.za/dataportal/index.php/catalog/central
 * http://od4d.com/
 
+Organizations
+- http://www.paris21.org/our-mandate
+
 Communities - Innovation
 * http://www.citi.org.za/citi-blog/
 * http://www.codebridge.org.za/
