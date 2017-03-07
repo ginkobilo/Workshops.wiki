@@ -2,13 +2,16 @@ Set of data and code
 - [https://github.com/DistrictDataLabs](https://github.com/DistrictDataLabs)
 
 
-Data
+Data non ordered
 - https://www.datapure.co/open-data-sets
 - https://movement.uber.com/cities
 - http://digital.cityofchicago.org/index.php/chicago-taxi-data-released
-- https://wpcurve.com/consumer-research-data/
+- https://wpcurve.com/consumer-research-data
+- http://bpp.mit.edu/datasets/
 - http://www.avuxi.com/
+- http://www.jenunderwood.com/2016/01/14/my-favorite-public-data-sources/
 
+Data per categories
 - https://data.gov.uk/
 Data provided by UK open data program. Includes government statistics on Economics, Finance, Health and Agriculture.
 - https://www.data.gov/
