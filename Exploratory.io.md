@@ -1,1 +1,2 @@
 - https://exploratory.io/tutorial
+- https://docs.exploratory.io/tutorials/quick-start.html
