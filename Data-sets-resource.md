@@ -4,6 +4,7 @@ Set of data and code
 
 Data
 - https://www.datapure.co/open-data-sets
+- https://movement.uber.com/cities
 
 - https://data.gov.uk/
 Data provided by UK open data program. Includes government statistics on Economics, Finance, Health and Agriculture.
