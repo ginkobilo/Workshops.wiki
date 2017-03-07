@@ -5,6 +5,7 @@ Set of data and code
 Data
 - https://www.datapure.co/open-data-sets
 - https://movement.uber.com/cities
+- http://digital.cityofchicago.org/index.php/chicago-taxi-data-released/
 - http://www.avuxi.com/
 
 - https://data.gov.uk/
