@@ -4,6 +4,7 @@ Generic
 - https://www.datacamp.com/getting-started
 - http://www.mecodem.eu/ : open-source tool for simplifying big data analysis and visualization
 - http://duspviz.mit.edu/tutorials/
+- https://github.com/gboeing/urban-data-science/tree/master/Examples-and-Demos
 
 R
 - https://blog.exploratory.io/creating-geojson-out-of-shapefile-in-r-40bc0005857d#.58ck9h48y
