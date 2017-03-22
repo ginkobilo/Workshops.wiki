@@ -28,6 +28,7 @@ Communities - Research
 * http://www.cssr.uct.ac.za/
 * http://www.samra.co.za/
 * http://www.sanren.ac.za/
+* https://sites.google.com/site/alexzimper/
 * http://www.ruben.uct.ac.za/
 
 
