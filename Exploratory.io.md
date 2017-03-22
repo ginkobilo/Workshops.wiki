@@ -1,3 +1,4 @@
 - https://exploratory.io/tutorial
 - https://docs.exploratory.io/tutorials/quick-start.html
 - https://blog.exploratory.io/visualizing-geospatial-data-with-your-own-geojson-f96dde0f6296#.brvm7lmde
+- https://blog.exploratory.io/do-less-in-sql-more-in-r-if-you-want-to-understand-your-data-better-a2e952f3cd7d#.u0nvygms2
