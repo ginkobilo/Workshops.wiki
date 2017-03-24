@@ -14,6 +14,7 @@
 - python; CC : http://automatingosint.com/blog/2015/08/osint-python-common-crawl/
 - python; CC; MapReduce : http://eliteinformatiker.de/2016/05/01/analyzing-the-commoncrawl-using-mapreduce
 - python; CC; commoncrawljob : https://pypi.python.org/pypi/CommonCrawlJob
+- python; CC; commoncrawljob : https://pythonhosted.org/CommonCrawlJob/examples/README.html#common-crawl-region
 - python; webpy;CC :  https://hub.docker.com/r/stasov/webpy-common-crawl/
 - EMR; mrjob : http://blog.marcomontagna.com/2016/02/28/extracting-phone-numbers-from-cc/
 - EMR; CC : https://aws.amazon.com/blogs/big-data/indexing-common-crawl-metadata-on-amazon-emr-using-cascading-and-elasticsearch/
