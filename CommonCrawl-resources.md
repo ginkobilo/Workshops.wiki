@@ -1,0 +1,9 @@
+- spark; py-mrjob : https://pythonhosted.org/mrjob/guides/spark.html#why-mrjob-with-spark
+- cc-mrjob : https://github.com/commoncrawl/cc-mrjob
+- EMR; mrjob : https://github.com/mcroydon/social-graph-analysis
+- EMR; CC : https://github.com/rossf7/elasticrawl#installation
+- EMR; CC : http://dius.com.au/2014/01/07/eat-5-terabytes-lunch-hour-elastic-mapreduce/
+- EMR; CC : https://engineeringblog.yelp.com/2015/03/analyzing-the-web-for-the-price-of-a-sandwich.html
+- elasticcrawl; cc : https://rossfairbanks.com/2015/01/03/parsing-common-crawl-using-elasticrawl.html
+- sparkwarc; sparklyr; CC : https://github.com/javierluraschi/sparkwarc
+- 
