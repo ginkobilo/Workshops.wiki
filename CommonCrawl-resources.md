@@ -22,3 +22,6 @@
 
 Amazon
 - Using IPython Notebook to Analyze Data with Amazon EMR : https://aws.amazon.com/blogs/big-data/using-ipython-notebook-to-analyze-data-with-amazon-emr/
+- http://tech.marksblogg.com/petabytes-of-website-data-spark-emr.html
+- http://dius.com.au/2014/01/07/eat-5-terabytes-lunch-hour-elastic-mapreduce/
+
