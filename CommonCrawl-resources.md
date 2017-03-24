@@ -18,6 +18,7 @@
 - python; webpy;CC :  https://hub.docker.com/r/stasov/webpy-common-crawl/
 - EMR; mrjob : http://blog.marcomontagna.com/2016/02/28/extracting-phone-numbers-from-cc/
 - EMR; CC : https://aws.amazon.com/blogs/big-data/indexing-common-crawl-metadata-on-amazon-emr-using-cascading-and-elasticsearch/
+- EMR; spark; R : https://github.com/rstudio/rstudio-conf/blob/master/2017/R_and_Spark_Javier_Luraschi/analyzing-4-billion-tags-with-r-and-spark.Rmd
 
 
 Amazon
