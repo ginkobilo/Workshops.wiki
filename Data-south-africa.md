@@ -15,6 +15,9 @@ Open Data portal
 
 Organizations
 - http://www.paris21.org/our-mandate
+- http://www.innovationedge.org.za/
+- http://www.trustafrica.org/en/
+
 
 Communities - Innovation
 * http://www.citi.org.za/citi-blog/
