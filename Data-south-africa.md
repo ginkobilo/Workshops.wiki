@@ -11,6 +11,7 @@ Open Data portal
 * http://data.worldbank.org/country/south-africa
 * https://www.datafirst.uct.ac.za/dataportal/index.php/catalog/central
 * http://od4d.com/
+* https://wazimap.co.za
 
 Organizations
 - http://www.paris21.org/our-mandate
@@ -30,7 +31,7 @@ Communities - Research
 * http://www.sanren.ac.za/
 * https://sites.google.com/site/alexzimper/
 * http://www.ruben.uct.ac.za/
-
+* https://openup.org.za/ (formerly http://code4sa.org/ )
 
 Events
 * http://innovationsummit.co.za/
