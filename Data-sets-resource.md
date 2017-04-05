@@ -1,6 +1,12 @@
 Set of data and code
 - [https://github.com/DistrictDataLabs](https://github.com/DistrictDataLabs)
+- Arizona State University : Set of data (flicker,foursquare, bc...) http://socialcomputing.asu.edu/pages/datasets
+- Stanford Large Network Dataset Collection : https://snap.stanford.edu/data/
+- KD Nuggets : Data: Government, State, City, Local and Public : http://www.kdnuggets.com/datasets/government-local-public.html
+- KD Nuggets : Data: APIs, Hubs, Marketplaces, and Platforms : http://www.kdnuggets.com/datasets/api-hub-marketplace-platform.html
 
+Data Challenges
+- Hubway : http://hubwaydatachallenge.org/trip-history-data/
 
 Data non ordered
 - https://www.datapure.co/open-data-sets
