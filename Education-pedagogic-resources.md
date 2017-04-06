@@ -8,3 +8,6 @@
 Tutorials intro ML
 - https://bigml.com/ml101/
 - https://bigml.com/tutorials/
+--
+Other organization
+- https://schoolofdata.org/blog/
