@@ -52,3 +52,7 @@ European Economy data can be downloaded from the Europa portal site. The dataset
 - http://www.oecd.org/statistics/
 
 On this site you will find a whole range of statistics for each of the 30 OECD countries, the euro area and the OECD as a whole. The statistics are arranged by topic group, including national Accounts, Finance, Agriculture, Development, International Trade, Labour, Prices, Public Management and Short-term Economic Statistics.
+
+- Our World in Data: Explore the ongoing history of human civilization at the broadest level, through research and data visualization. HDI: https://ourworldindata.org/human-development-index/
+- GHSL - Global Human Settlement Layer - A new open and free tool for assessing the human presence on the planet : http://ghslsys.jrc.ec.europa.eu/index.php
+- COMMERCE DATA  USABILITY PROJECT: https://www.commerce.gov/datausability/ : With tens of thousands of datasets ranging from satellite imagery to material standards to demographic surveys, the U.S. Department of Commerce has long been in the business of Open Data. Through the Commerce Data Usability Project, go on a series of guided tours through the Commerce data lake and learn how you can leverage this free and open data to unlock the possible.
