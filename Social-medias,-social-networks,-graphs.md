@@ -1,2 +1,3 @@
 - http://vosonlab.net/SocialMediaLab
+- https://github.com/joshuaaclark/SNAinRworkshop
 - abmodels: http://vps226121.ovh.net/ : gamma
