@@ -12,3 +12,4 @@ Tutorials intro ML
 
 Other organisations
 - https://schoolofdata.org/blog/
+- http://www.unitar.org/thematic-areas/promote-economic-development-and-social-inclusion/social-media-development
