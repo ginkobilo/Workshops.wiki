@@ -19,3 +19,7 @@ Python
 
 Cheatsheet
 - http://www.analyticsvidhya.com/blog/2015/09/full-cheatsheet-machine-learning-algorithms/
+
+Data focused
+- https://www.linkedin.com/pulse/global-trade-network-evolution-gergely-svigruha
+- https://www.linkedin.com/pulse/how-find-economic-blocs-powerhouses-from-trading-gergely-svigruha
