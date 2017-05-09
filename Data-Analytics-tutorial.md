@@ -1,6 +1,7 @@
 Generic
 - https://github.com/jadianes/data-science-your-way
 - https://github.com/alexmilowski/data-science/tree/master/activities
+- https://github.com/gboeing/urban-data-science
 - http://socialmedia-class.org/twittertutorial.html
 - https://www.datacamp.com/getting-started
 - http://www.mecodem.eu/ : open-source tool for simplifying big data analysis and visualization
