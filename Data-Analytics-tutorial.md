@@ -17,6 +17,7 @@ R
 Python
 - https://www.dataquest.io/blog/python-json-tutorial/
 - https://www.kaggle.com/helgejo/titanic/an-interactive-data-science-tutorial/
+- https://activewizards.com/blog/top-15-libraries-for-data-science-in-python/
 
 Cheatsheet
 - http://www.analyticsvidhya.com/blog/2015/09/full-cheatsheet-machine-learning-algorithms/
