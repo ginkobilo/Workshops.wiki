@@ -1,3 +1,6 @@
 - RapidMiner
-- rapidminer and R https://marketplace.rapidminer.com/UpdateServer/faces/product_details.xhtml?productId=rmx_r_scripting
+-- rapidminer and R https://marketplace.rapidminer.com/UpdateServer/faces/product_details.xhtml?productId=rmx_r_scripting
+- Knime
+- Orange
+- Weka
 - 
