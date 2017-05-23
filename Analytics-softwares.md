@@ -1,1 +1,3 @@
-- https://marketplace.rapidminer.com/UpdateServer/faces/product_details.xhtml?productId=rmx_r_scripting
+- RapidMiner
+- rapidminer and R https://marketplace.rapidminer.com/UpdateServer/faces/product_details.xhtml?productId=rmx_r_scripting
+- 
