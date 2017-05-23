@@ -1,0 +1,3 @@
+- https://bigdatauniversity.com/courses/r-101/
+- https://www.udacity.com/course/intro-to-statistics--st101#
+- http://onlinestatbook.com/2/index.html
