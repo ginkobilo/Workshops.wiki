@@ -13,6 +13,7 @@ R
 - https://blog.exploratory.io/creating-geojson-out-of-shapefile-in-r-40bc0005857d#.58ck9h48y
 - http://analyzecore.com/2017/02/08/twitter-sentiment-analysis-doc2vec/
 - https://cran.r-project.org/web/packages/Rfacebook/index.html
+- https://www.linkedin.com/learning/learning-r
 
 Python
 - https://www.dataquest.io/blog/python-json-tutorial/
