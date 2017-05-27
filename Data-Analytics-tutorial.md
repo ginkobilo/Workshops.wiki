@@ -14,6 +14,7 @@ R
 - http://analyzecore.com/2017/02/08/twitter-sentiment-analysis-doc2vec/
 - https://cran.r-project.org/web/packages/Rfacebook/index.html
 - https://www.linkedin.com/learning/learning-r
+- https://shiring.github.io/networks/2017/05/15/got_final
 
 Python
 - https://www.dataquest.io/blog/python-json-tutorial/
