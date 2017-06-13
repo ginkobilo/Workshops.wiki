@@ -30,3 +30,6 @@ Cheatsheet
 Data focused
 - https://www.linkedin.com/pulse/global-trade-network-evolution-gergely-svigruha
 - https://www.linkedin.com/pulse/how-find-economic-blocs-powerhouses-from-trading-gergely-svigruha
+
+WebTechno
+- https://github.com/dexteryy/spellbook-of-modern-webdev
