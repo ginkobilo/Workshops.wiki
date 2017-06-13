@@ -35,4 +35,5 @@ WebTechno
 - https://github.com/dexteryy/spellbook-of-modern-webdev
 
 Deep Learning
-- https://github.com/JostineHo/mememoji
+- Facial recognition: https://github.com/JostineHo/mememoji
+- Chatbots: https://github.com/shiffman/ChatBot-Workshop
