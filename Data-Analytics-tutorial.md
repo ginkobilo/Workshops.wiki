@@ -33,3 +33,6 @@ Data focused
 
 WebTechno
 - https://github.com/dexteryy/spellbook-of-modern-webdev
+
+Deep Learning
+- https://github.com/JostineHo/mememoji
