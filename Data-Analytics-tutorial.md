@@ -37,3 +37,4 @@ WebTechno
 Deep Learning
 - Facial recognition: https://github.com/JostineHo/mememoji
 - Chatbots: https://github.com/shiffman/ChatBot-Workshop
+- https://datascienceplus.com/deep-learning-with-r
