@@ -8,3 +8,6 @@ Data science :
 Conference infoviz:
 * http://informationplusconference.com/#about
 * interactive demos : http://www.aviz.fr/~bbach/publicize_vis_2016/
+
+Visualization
+- http://www.hyperight.com/How-To-Not-Accidentally-Create-Data-Visualizations-That-Lie.html
