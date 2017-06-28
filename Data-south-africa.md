@@ -18,6 +18,8 @@ Organizations99
 - http://www.innovationedge.org.za/
 - http://www.trustafrica.org/en/
 - http://www.citi.org.za
+- http://data.afd.fr/#section-dashboards
+- http://stats4dev.com/
 
 
 Communities - Innovation
