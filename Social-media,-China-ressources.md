@@ -6,3 +6,5 @@ R - Weibo API
 - https://r-forge.r-project.org/R/?group_id=1054
 - https://github.com/sjhfx/Rweibo
 - https://github.com/chainsawriot/weiborr
+NLP
+- https://github.com/NLPIR-team/NLPIR-ICTCLAS - 
