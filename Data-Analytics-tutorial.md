@@ -16,7 +16,7 @@ R
 - https://www.linkedin.com/learning/learning-r
 - https://shiring.github.io/networks/2017/05/15/got_final
 - https://github.com/treselle-systems/CDR_analysis_using_K_means_with_R (http://www.treselle.com/blog/call-detail-record-analysis-k-means-clustering-with-r/, https://dandelion.eu/accounts/login/?next=/datagems/SpazioDati/telecom-sms-call-internet-mi/resource/)
-
+- https://www.stoltzmaniac.com/facial-recognition-in-r/
 Python
 - https://www.dataquest.io/blog/python-json-tutorial/
 - https://www.kaggle.com/helgejo/titanic/an-interactive-data-science-tutorial/
