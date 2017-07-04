@@ -8,3 +8,5 @@ R - Weibo API
 - https://github.com/chainsawriot/weiborr
 NLP
 - https://github.com/NLPIR-team/NLPIR-ICTCLAS - 
+Weibo
+- https://github.com/sjhfx/rwda/tree/master/man
