@@ -1,3 +1,5 @@
 - http://vosonlab.net/SocialMediaLab
 - https://github.com/joshuaaclark/SNAinRworkshop
 - abmodels: http://vps226121.ovh.net/ : gamma
+- http://faculty.ucr.edu/~hanneman/nettext/
+- https://github.com/joshuaaclark/SNAinRworkshop/blob/master/03a_Visualization_Gephi.pdf
