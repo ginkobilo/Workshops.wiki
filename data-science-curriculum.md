@@ -1,0 +1,2 @@
+- https://github.com/datasciencemasters/go#the-open-source-data-science-curriculum
+- http://stats4dev.com/prez/Dataviz+et+Datastory+Workshop+-+UNSSC+Nairobi.html?
