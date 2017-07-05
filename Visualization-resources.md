@@ -6,3 +6,4 @@
 - http://www.datavizdoneright.com/
 - http://flowingcity.com/
 - http://visdown.amitkaps.com/
+- https://ft-interactive.github.io/visual-vocabulary/
