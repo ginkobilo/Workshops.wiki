@@ -7,3 +7,6 @@
 - http://flowingcity.com/
 - http://visdown.amitkaps.com/
 - https://ft-interactive.github.io/visual-vocabulary/
+
+Python
+- https://medium.com/@plotlygraphs/introducing-dash-5ecf7191b503
