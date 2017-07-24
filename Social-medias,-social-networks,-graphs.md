@@ -2,4 +2,5 @@
 - https://github.com/joshuaaclark/SNAinRworkshop
 - abmodels: http://vps226121.ovh.net/ : gamma
 - http://faculty.ucr.edu/~hanneman/nettext/
-- https://github.com/joshuaaclark/SNAinRworkshop/blob/master/03a_Visualization_Gephi.pdf
+- Gephi: https://github.com/joshuaaclark/SNAinRworkshop/blob/master/03a_Visualization_Gephi.pdf
+- Gephi: https://medium.com/@Luca/guide-analyzing-twitter-networks-with-gephi-0-9-1-2e0220d9097d
