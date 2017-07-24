@@ -3,3 +3,9 @@ Python
 
 H2O
 - https://blog.h2o.ai/2017/06/automatic-machine-learning/
+
+Deep Learning
+- Facial recognition: https://github.com/JostineHo/mememoji
+- Chatbots: https://github.com/shiffman/ChatBot-Workshop
+- https://datascienceplus.com/deep-learning-with-r
+- https://medium.com/intuitionmachine/the-strange-loop-in-deep-learning-38aa7caf6d7d
