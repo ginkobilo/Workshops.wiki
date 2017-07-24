@@ -7,6 +7,7 @@
 - http://flowingcity.com/
 - http://visdown.amitkaps.com/
 - https://ft-interactive.github.io/visual-vocabulary/
+- designing for uncertainty: http://visualization.ischool.uw.edu/hci_uncertainty/
 
 Python
 - https://medium.com/@plotlygraphs/introducing-dash-5ecf7191b503
