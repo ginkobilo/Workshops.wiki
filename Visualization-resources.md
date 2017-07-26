@@ -12,3 +12,6 @@
 
 Python
 - https://medium.com/@plotlygraphs/introducing-dash-5ecf7191b503
+
+Javascript
+- https://github.com/tensorflow/playground / https://aiexperiments.withgoogle.com/visualizing-high-dimensional-space
