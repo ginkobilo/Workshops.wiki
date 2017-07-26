@@ -15,3 +15,6 @@ Python
 
 Javascript
 - https://github.com/tensorflow/playground / https://aiexperiments.withgoogle.com/visualizing-high-dimensional-space
+
+R
+- http://giorasimchoni.com/2017/07/30/2017-07-30-data-paintings-the-kandinsky-package/
