@@ -1,10 +1,10 @@
-- Collect
+* Collect
 
-- Preprocess
--- OpenRefine: https://github.com/OpenRefine/OpenRefine
+* Preprocess
+  * OpenRefine: https://github.com/OpenRefine/OpenRefine
 
-- Analyze
+* Analyze
 
-- Visualize
+* Visualize
 
-- Communicate
+* Communicate
