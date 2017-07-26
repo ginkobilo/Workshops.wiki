@@ -1,7 +1,7 @@
 - Collect
 
 - Preprocess
-* https://github.com/OpenRefine/OpenRefine
+** https://github.com/OpenRefine/OpenRefine
 
 - Analyze
 
