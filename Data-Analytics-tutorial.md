@@ -23,6 +23,7 @@ Python
 - https://activewizards.com/blog/top-15-libraries-for-data-science-in-python/
 - https://www.datacamp.com/courses/introduction-to-data-visualization-with-python
 - https://www.digitalocean.com/community/tutorials/a-guide-to-time-series-forecasting-with-prophet-in-python-3?_lrsc=082cd85b-1231-4a30-8448-7006cdd88603
+- https://enigmahelp.zendesk.com/hc/en-us/articles/115000571071-Data-Analysis-101-exploring-NYC-building-permits-with-pandas-
 
 Cheatsheet
 - http://www.analyticsvidhya.com/blog/2015/09/full-cheatsheet-machine-learning-algorithms/
