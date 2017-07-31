@@ -15,3 +15,4 @@ Deep Learning
 Generic explanations
 - http://blogs.getty.edu/iris/predicting-the-past-digital-art-history-modeling-and-machine-learning/
 - https://medium.com/weightsandbiases/an-introduction-to-model-ensembling-63effc2ca4b3?imm_mid=0f4c20&cmp=em-data-na-na-newsltr_20170726
+- https://www.oreilly.com/ideas/ideas-on-interpreting-machine-learning
