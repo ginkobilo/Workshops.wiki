@@ -3,7 +3,7 @@
 - http://students.brown.edu/seeing-theory/statistical-inference/index.html
 - http://www.r2d3.us/visual-intro-to-machine-learning-part-1/
 - https://www.naftaliharris.com/blog/visualizing-dbscan-clustering/
-
+- http://ncase.me/polygons/
 --
 Tutorials intro ML
 - https://bigml.com/ml101/
