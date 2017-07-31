@@ -8,6 +8,7 @@ Generic
 - http://duspviz.mit.edu/tutorials/
 - https://github.com/gboeing/urban-data-science/tree/master/Examples-and-Demos
 - https://github.com/prolific-idea/Machine-Learning-for-Beginners
+- https://github.com/jphall663/GWU_data_mining
 
 R
 - https://blog.exploratory.io/creating-geojson-out-of-shapefile-in-r-40bc0005857d#.58ck9h48y
