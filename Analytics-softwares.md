@@ -3,4 +3,4 @@
 - Knime
 - Orange
 - Weka
-- 
+- PaaS: trifacta, exploratory.io, https://data.world/
