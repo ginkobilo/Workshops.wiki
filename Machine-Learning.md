@@ -10,6 +10,7 @@ Deep Learning
 - https://datascienceplus.com/deep-learning-with-r
 - https://medium.com/intuitionmachine/the-strange-loop-in-deep-learning-38aa7caf6d7d
 - Deep Learning For Coders 1: https://www.youtube.com/playlist?list=PLfYUBJiXbdtS2UQRzyrxmyVHoGW0gmLSM
+- Putting AI to work : https://www.youtube.com/watch?list=PLwjjyiP72rZowmqLl8ywVftPohDDwoFw4&v=kDvn2eOOlz4
 
 Generic explanations
 - http://blogs.getty.edu/iris/predicting-the-past-digital-art-history-modeling-and-machine-learning/
