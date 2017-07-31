@@ -9,3 +9,6 @@ Deep Learning
 - Chatbots: https://github.com/shiffman/ChatBot-Workshop
 - https://datascienceplus.com/deep-learning-with-r
 - https://medium.com/intuitionmachine/the-strange-loop-in-deep-learning-38aa7caf6d7d
+
+Generic explanations
+- http://blogs.getty.edu/iris/predicting-the-past-digital-art-history-modeling-and-machine-learning/
