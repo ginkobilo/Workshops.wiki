@@ -29,6 +29,8 @@ CommonCrawl and Spark
 - http://tech.marksblogg.com/petabytes-of-website-data-spark-emr.html
 
 CommonCrawl and Python
+- https://dmorgan.info/posts/common-crawl-python/
+
 - https://github.com/ikreymer/cdx-index-client
 - https://github.com/ikreymer/pywb/wiki/CDX-Server-API
 - https://github.com/ikreymer/pywb
