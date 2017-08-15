@@ -1,1 +1,2 @@
 - https://github.com/kailashahirwar/cheatsheets-ai
+- http://blogs.sas.com/content/subconsciousmusings/files/2017/04/machine-learning-cheet-sheet.png
