@@ -2,7 +2,7 @@
 
 * Preprocess
   * OpenRefine: https://github.com/OpenRefine/OpenRefine
-  * Psark: https://www.supergloo.com/scala-apache-spark/
+  * Spark: https://www.supergloo.com/scala-apache-spark/
 * Analyze
 
 
