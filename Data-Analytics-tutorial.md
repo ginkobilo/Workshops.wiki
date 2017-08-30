@@ -35,3 +35,7 @@ Data focused
 
 WebTechno
 - https://github.com/dexteryy/spellbook-of-modern-webdev
+
+TopicWise
+HR analytics
+- https://github.com/kevinjolly/hr
