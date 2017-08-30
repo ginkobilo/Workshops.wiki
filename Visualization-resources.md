@@ -20,3 +20,6 @@ Javascript
 
 R
 - http://giorasimchoni.com/2017/07/30/2017-07-30-data-paintings-the-kandinsky-package/
+
+All
+- https://github.com/fasouto/awesome-dataviz
