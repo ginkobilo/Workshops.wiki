@@ -13,12 +13,16 @@ Deep Learning
 - https://medium.com/intuitionmachine/the-strange-loop-in-deep-learning-38aa7caf6d7d
 - Deep Learning For Coders 1: https://www.youtube.com/playlist?list=PLfYUBJiXbdtS2UQRzyrxmyVHoGW0gmLSM
 - Putting AI to work : https://www.youtube.com/watch?list=PLwjjyiP72rZowmqLl8ywVftPohDDwoFw4&v=kDvn2eOOlz4
+- https://medium.com/@gokul_uf/the-anatomy-of-deep-learning-frameworks-46e2a7af5e47
 
 Generic explanations
+- https://brohrer.github.io/blog.html
 - http://blogs.getty.edu/iris/predicting-the-past-digital-art-history-modeling-and-machine-learning/
 - https://medium.com/weightsandbiases/an-introduction-to-model-ensembling-63effc2ca4b3?imm_mid=0f4c20&cmp=em-data-na-na-newsltr_20170726
 - https://www.oreilly.com/ideas/ideas-on-interpreting-machine-learning
 - http://brohrer.github.io/blog.html
+- https://medium.com/machine-learning-for-humans/why-machine-learning-matters-6164faf1df12
+- https://brohrer.github.io/how_bayesian_inference_works.html#marginal
 
 DAtaviz for ML:
 - https://pair-code.github.io/facets/
