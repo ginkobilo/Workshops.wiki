@@ -1,5 +1,6 @@
 Python
 - https://www.datacamp.com/community/tutorials/scikit-learn-tutorial-baseball-2
+- https://www.datacamp.com/community/tutorials/scikit-learn-fake-news#gs.YqFAVdQ
 - https://github.com/AxeldeRomblay/MLBox
 
 H2O
