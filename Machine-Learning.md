@@ -19,3 +19,6 @@ Generic explanations
 - https://medium.com/weightsandbiases/an-introduction-to-model-ensembling-63effc2ca4b3?imm_mid=0f4c20&cmp=em-data-na-na-newsltr_20170726
 - https://www.oreilly.com/ideas/ideas-on-interpreting-machine-learning
 - http://brohrer.github.io/blog.html
+
+DAtaviz for ML:
+- https://pair-code.github.io/facets/
