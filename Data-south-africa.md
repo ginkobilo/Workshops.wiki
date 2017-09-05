@@ -51,3 +51,6 @@ Social medias
 
 Data other countries
 * http://opendata.dlab.or.tz/
+
+DAta and api
+- https://api.dhsprogram.com/#/api-querybuilder.cfm
