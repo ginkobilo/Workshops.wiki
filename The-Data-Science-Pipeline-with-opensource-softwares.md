@@ -15,3 +15,4 @@
 
 * global
 - https://github.com/igorbarinov/awesome-data-engineering/blob/master/README.md#workflow
+- https://bigdl-project.github.io/master/
