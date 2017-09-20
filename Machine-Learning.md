@@ -14,6 +14,7 @@ Deep Learning
 - Deep Learning For Coders 1: https://www.youtube.com/playlist?list=PLfYUBJiXbdtS2UQRzyrxmyVHoGW0gmLSM
 - Putting AI to work : https://www.youtube.com/watch?list=PLwjjyiP72rZowmqLl8ywVftPohDDwoFw4&v=kDvn2eOOlz4
 - https://medium.com/@gokul_uf/the-anatomy-of-deep-learning-frameworks-46e2a7af5e47
+- https://github.com/handong1587/handong1587.github.io/blob/master/_posts/deep_learning/2015-10-09-generative-models.md
 
 Generic explanations
 - https://brohrer.github.io/blog.html
