@@ -8,6 +8,7 @@
   * https://github.com/apache/incubator-superset
   * http://deepdive.stanford.edu/
   * https://www.dataiku.com/dss/trynow/
+  * https://www.yhat.com/products/rodeo
 
 * Visualize
   * https://redash.io/
