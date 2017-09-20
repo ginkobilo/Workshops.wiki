@@ -1,3 +1,6 @@
+Africa, social networks:
+- https://olivierwalther.net/sna/
+
 Chinese NLP for Market Research
 - https://api.anacode.de/landing/
 Chinese news tracking
