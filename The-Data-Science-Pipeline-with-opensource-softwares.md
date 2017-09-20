@@ -7,6 +7,7 @@
   * http://www.metabase.com/
   * https://github.com/apache/incubator-superset
   * http://deepdive.stanford.edu/
+  * https://www.dataiku.com/dss/trynow/
 
 * Visualize
   * https://redash.io/
