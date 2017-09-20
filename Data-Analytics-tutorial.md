@@ -18,6 +18,7 @@ R
 - https://shiring.github.io/networks/2017/05/15/got_final
 - https://github.com/treselle-systems/CDR_analysis_using_K_means_with_R (http://www.treselle.com/blog/call-detail-record-analysis-k-means-clustering-with-r/, https://dandelion.eu/accounts/login/?next=/datagems/SpazioDati/telecom-sms-call-internet-mi/resource/)
 - https://www.stoltzmaniac.com/facial-recognition-in-r/
+
 Python
 - https://www.dataquest.io/blog/python-json-tutorial/
 - https://www.kaggle.com/helgejo/titanic/an-interactive-data-science-tutorial/
@@ -25,6 +26,8 @@ Python
 - https://www.datacamp.com/courses/introduction-to-data-visualization-with-python
 - https://www.digitalocean.com/community/tutorials/a-guide-to-time-series-forecasting-with-prophet-in-python-3?_lrsc=082cd85b-1231-4a30-8448-7006cdd88603
 - https://enigmahelp.zendesk.com/hc/en-us/articles/115000571071-Data-Analysis-101-exploring-NYC-building-permits-with-pandas-
+- http://blog.yhat.com/posts/stock-data-python.html
+- 
 
 Cheatsheet
 - http://www.analyticsvidhya.com/blog/2015/09/full-cheatsheet-machine-learning-algorithms/
