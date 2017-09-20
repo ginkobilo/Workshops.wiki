@@ -1,5 +1,6 @@
 - http://setosa.io/ev/
 - http://setosa.io/
+- http://setosa.io/ev/markov-chains/
 - http://students.brown.edu/seeing-theory/statistical-inference/index.html
 - http://www.r2d3.us/visual-intro-to-machine-learning-part-1/
 - https://www.naftaliharris.com/blog/visualizing-dbscan-clustering/
