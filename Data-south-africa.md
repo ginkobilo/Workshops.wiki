@@ -13,6 +13,18 @@ Open Data portal
 * http://od4d.com/
 * https://wazimap.co.za
 
+* https://knoema.com/atlas/South-Africa/topics/Tourism
+* https://www.southafricanmi.com/sa-consumer-spending-patterns.html
+* https://www.dataspace.fr/#_
+* http://sada-data.nrf.ac.za/
+* https://africaopendata.org/dataset/statistics-south-africa-tourism-accommodation
+* http://www.statssa.gov.za/?page_id=1847
+** tourism za
+* http://www.statssa.gov.za/?page_id=1854&PPN=P0352.1
+* http://www.statssa.gov.za/publications/P03521/P035212016.pdf
+* https://data.sa.gov.au/data/dataset/00824055-585f-488e-a7df-4ea9fd678496
+* https://data.sa.gov.au/data/dataset/tourism-visitor-statistics
+
 Organizations99
 - http://www.paris21.org/our-mandate
 - http://www.innovationedge.org.za/
