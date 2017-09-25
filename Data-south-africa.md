@@ -19,6 +19,7 @@ Open Data portal
 * http://sada-data.nrf.ac.za/
 * https://africaopendata.org/dataset/statistics-south-africa-tourism-accommodation
 * http://www.statssa.gov.za/?page_id=1847
+* https://data.worldbank.org/country/south-africa?view=chart
 ** tourism za
 * http://www.statssa.gov.za/?page_id=1854&PPN=P0352.1
 * http://www.statssa.gov.za/publications/P03521/P035212016.pdf
