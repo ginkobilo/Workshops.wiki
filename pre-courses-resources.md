@@ -3,3 +3,5 @@
 - http://onlinestatbook.com/2/index.html
 - https://www.youtube.com/watch?v=21EiKfQYZXc
 - https://archive.li/usaTK
+- https://livebook.datascienceheroes.com/
+
