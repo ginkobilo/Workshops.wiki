@@ -14,6 +14,7 @@
 
 Python
 - https://medium.com/@plotlygraphs/introducing-dash-5ecf7191b503
+- https://github.com/bokeh/bokeh-notebooks/tree/master/tutorial
 
 Javascript
 - https://github.com/tensorflow/playground / https://aiexperiments.withgoogle.com/visualizing-high-dimensional-space
