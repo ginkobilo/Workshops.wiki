@@ -6,4 +6,6 @@
 - https://livebook.datascienceheroes.com/
 
 
-- R for data science: http://r4ds.had.co.nz/
+R for data science: 
+* http://r4ds.had.co.nz/
+* https://github.com/hadley/r4ds
