@@ -5,3 +5,5 @@
 - https://archive.li/usaTK
 - https://livebook.datascienceheroes.com/
 
+
+- R for data science: http://r4ds.had.co.nz/
