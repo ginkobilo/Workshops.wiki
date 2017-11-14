@@ -14,6 +14,7 @@ Data Challenges
 
 Data non ordered
 - http://bigdata.cs.byu.edu/index.php/2015/09/14/37/
+- https://www.datasciencecentral.com/group/resources/forum/topics/big-data-sets-available-for-free
 - https://www.datapure.co/open-data-sets
 - https://movement.uber.com/cities
 - http://digital.cityofchicago.org/index.php/chicago-taxi-data-released
