@@ -1,0 +1,1 @@
+* https://www.facebook.com/ads/audience-insights/geography?act=313355112091622&age=23-&city=2632854&relationship=2
