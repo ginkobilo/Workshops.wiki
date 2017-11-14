@@ -9,3 +9,6 @@ R for data science:
 * https://github.com/hadley/r4ds
 * https://livebook.datascienceheroes.com/
 * https://www.tidyverse.org/
+
+Python for data science:
+- https://github.com/jakevdp/PythonDataScienceHandbook
