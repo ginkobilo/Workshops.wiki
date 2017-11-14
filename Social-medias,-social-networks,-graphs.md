@@ -7,3 +7,6 @@
 
 Collect data
 - twitter - https://github.com/bianjiang/tweetf0rm
+
+Machine learning and social media
+- http://www.emilio.ferrara.name/i400-590-mining-the-social-web/
