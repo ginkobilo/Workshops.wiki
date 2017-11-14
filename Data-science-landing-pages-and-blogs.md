@@ -1,0 +1,3 @@
+- https://data-science-repo.zeef.com/ashish.jagani
+- https://www.dataquest.io/blog/
+- http://podcast.ito.com/
