@@ -15,6 +15,7 @@ Deep Learning
 - Putting AI to work : https://www.youtube.com/watch?list=PLwjjyiP72rZowmqLl8ywVftPohDDwoFw4&v=kDvn2eOOlz4
 - https://medium.com/@gokul_uf/the-anatomy-of-deep-learning-frameworks-46e2a7af5e47
 - https://github.com/handong1587/handong1587.github.io/blob/master/_posts/deep_learning/2015-10-09-generative-models.md
+- python tuto: https://towardsdatascience.com/applied-deep-learning-part-2-real-world-case-studies-1bb4b142a585
 
 Generic explanations
 - https://brohrer.github.io/blog.html
