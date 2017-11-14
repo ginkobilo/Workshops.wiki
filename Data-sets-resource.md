@@ -7,6 +7,7 @@ Set of data and code
 
 Business Data
 - https://blog.datasyndrome.com/open-sourcing-relatos-business-graph-database-fca220daadd8
+
 Data Challenges
 - Hubway : http://hubwaydatachallenge.org/trip-history-data/
 
