@@ -22,8 +22,10 @@ Generic explanations
 - https://medium.com/weightsandbiases/an-introduction-to-model-ensembling-63effc2ca4b3?imm_mid=0f4c20&cmp=em-data-na-na-newsltr_20170726
 - https://www.oreilly.com/ideas/ideas-on-interpreting-machine-learning
 - http://brohrer.github.io/blog.html
-- https://medium.com/machine-learning-for-humans/why-machine-learning-matters-6164faf1df12
 - https://brohrer.github.io/how_bayesian_inference_works.html#marginal
 
 DAtaviz for ML:
 - https://pair-code.github.io/facets/
+
+Tutos/books
+- https://medium.com/machine-learning-for-humans/why-machine-learning-matters-6164faf1df12
