@@ -29,6 +29,8 @@ Open Data portal
 * https://data.sa.gov.au/data/dataset/00824055-585f-488e-a7df-4ea9fd678496
 * https://data.sa.gov.au/data/dataset/tourism-visitor-statistics
 
+DAta science in south africa
+* http://blog.dwyer.co.za/2016/03/data-science-and-higher-education-south.html
 Organizations99
 - http://www.paris21.org/our-mandate
 - http://www.innovationedge.org.za/
