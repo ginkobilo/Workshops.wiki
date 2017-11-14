@@ -23,3 +23,7 @@ R
 
 All
 - https://github.com/fasouto/awesome-dataviz
+
+Why
+- http://seeingdata.org/original-seeing-data-research/background-seeing-data/
+- https://alshams.github.io/responsibledata/bias-in-data-viz/
