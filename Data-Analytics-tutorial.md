@@ -27,10 +27,6 @@ Python
 - https://www.digitalocean.com/community/tutorials/a-guide-to-time-series-forecasting-with-prophet-in-python-3?_lrsc=082cd85b-1231-4a30-8448-7006cdd88603
 - https://enigmahelp.zendesk.com/hc/en-us/articles/115000571071-Data-Analysis-101-exploring-NYC-building-permits-with-pandas-
 - http://blog.yhat.com/posts/stock-data-python.html
-- 
-
-Cheatsheet
-- http://www.analyticsvidhya.com/blog/2015/09/full-cheatsheet-machine-learning-algorithms/
 
 Data focused
 - https://www.linkedin.com/pulse/global-trade-network-evolution-gergely-svigruha
