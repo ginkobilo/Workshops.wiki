@@ -1,3 +1,5 @@
+Wiki
+- Wikipedia https://blog.wikimedia.org/2018/01/16/wikipedia-rabbit-hole-clickstream/
 Set of data and code
 - [https://github.com/DistrictDataLabs](https://github.com/DistrictDataLabs)
 - Arizona State University : Set of data (flicker,foursquare, bc...) http://socialcomputing.asu.edu/pages/datasets
