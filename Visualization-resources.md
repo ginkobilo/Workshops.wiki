@@ -21,7 +21,7 @@ Javascript
 
 R
 - http://giorasimchoni.com/2017/07/30/2017-07-30-data-paintings-the-kandinsky-package/
-
+- http://www.cbs.dtu.dk/~eklund/beeswarm/
 All
 - https://github.com/fasouto/awesome-dataviz
 
