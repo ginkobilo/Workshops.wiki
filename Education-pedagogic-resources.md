@@ -5,6 +5,7 @@
 - http://www.r2d3.us/visual-intro-to-machine-learning-part-1/
 - https://www.naftaliharris.com/blog/visualizing-dbscan-clustering/
 - http://ncase.me/polygons/
+- https://colah.github.io/posts/2015-09-Visual-Information/
 --
 Tutorials intro ML
 - https://bigml.com/ml101/
