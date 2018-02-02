@@ -13,6 +13,7 @@
 * Visualize
   * https://redash.io/
   * https://github.com/plotly/dash
+  * https://flourish.studio
 * Communicate
 
 * global
