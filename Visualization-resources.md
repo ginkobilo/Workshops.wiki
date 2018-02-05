@@ -31,3 +31,6 @@ All
 Why
 - http://seeingdata.org/original-seeing-data-research/background-seeing-data/
 - https://alshams.github.io/responsibledata/bias-in-data-viz/
+
+Teams
+- https://research.google.com/bigpicture/
