@@ -11,3 +11,6 @@ Collect data
 
 Machine learning and social media
 - http://www.emilio.ferrara.name/i400-590-mining-the-social-web/
+
+web scrapper
+- https://github.com/ondergetekende/livescrape
