@@ -19,3 +19,13 @@
 * global
 - https://github.com/igorbarinov/awesome-data-engineering/blob/master/README.md#workflow
 - https://bigdl-project.github.io/master/
+
+* Additional:
+- https://netlytic.org/index.php
+- https://www.datawrapper.de/
+- https://www.stat.auckland.ac.nz/~wild/iNZight/index.php
+- http://minimaxir.com/2017/01/amazon-spark/
+- http://openrefine.org/
+- http://app.rawgraphs.io/
+- http://www.quadrigram.com/
+
