@@ -3,3 +3,4 @@ R
 
 Python
 - https://github.com/explosion/spaCy
+- http://www.nltk.org/
