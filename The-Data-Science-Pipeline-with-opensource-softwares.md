@@ -11,7 +11,7 @@
   * https://www.yhat.com/products/rodeo
 
 * Visualize
-  * https://redash.io/
+  * https://redash.io/ - ( https://redash.io/help-onpremise/setup/setting-up-redash-instance.html, https://redash.io/help-onpremise/dev/docker.html, 
   * https://github.com/plotly/dash
   * https://flourish.studio
 * Communicate
