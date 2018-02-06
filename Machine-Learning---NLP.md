@@ -1,2 +1,3 @@
 - https://pypi.python.org/pypi/fasttext
 - https://www.clips.uantwerpen.be/pages/pattern-dev
+- https://opennlp.apache.org/
