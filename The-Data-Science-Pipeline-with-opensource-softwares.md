@@ -1,4 +1,5 @@
 * Collect
+  * https://kf.kobotoolbox.org/
 
 * Preprocess
   * OpenRefine: https://github.com/OpenRefine/OpenRefine
@@ -9,9 +10,11 @@
   * http://deepdive.stanford.edu/
   * https://www.dataiku.com/dss/trynow/
   * https://www.yhat.com/products/rodeo
-  * NLP: http://iilabgt.org/
+  * NLP: http://iilabgt.org/ - http://www.iilabgt.org/webjigsaw
+
 * Visualize
   * https://redash.io/ - ( https://redash.io/help-onpremise/setup/setting-up-redash-instance.html, https://redash.io/help-onpremise/dev/docker.html, 
+
   * https://github.com/plotly/dash
   * https://flourish.studio
 * Communicate
