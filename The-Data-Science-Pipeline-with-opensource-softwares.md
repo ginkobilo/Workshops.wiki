@@ -29,3 +29,5 @@
 - http://app.rawgraphs.io/
 - http://www.quadrigram.com/
 
+* Curated lists:
+- http://opendata-tools.org/en/
