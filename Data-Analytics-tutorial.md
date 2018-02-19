@@ -28,6 +28,7 @@ Python
 - https://enigmahelp.zendesk.com/hc/en-us/articles/115000571071-Data-Analysis-101-exploring-NYC-building-permits-with-pandas-
 - http://blog.yhat.com/posts/stock-data-python.html
 - https://nealcaren.github.io/
+- Heat and Violence in Chicago: https://nbviewer.jupyter.org/github/brianckeegan/WeatherCrime/blob/master/Analysis.ipynb?create=1
 
 Data focused
 - https://www.linkedin.com/pulse/global-trade-network-evolution-gergely-svigruha
