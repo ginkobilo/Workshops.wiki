@@ -13,10 +13,10 @@
   * NLP: http://iilabgt.org/ - http://www.iilabgt.org/webjigsaw
 
 * Visualize
-  * https://redash.io/ - ( https://redash.io/help-onpremise/setup/setting-up-redash-instance.html, https://redash.io/help-onpremise/dev/docker.html, 
-
+  * https://redash.io/ - ( https://redash.io/help-onpremise/setup/setting-up-redash-instance.html, https://redash.io/help-onpremise/dev/docker.html
   * https://github.com/plotly/dash
   * https://flourish.studio
+  * https://github.com/twitter/SentenTree
 * Communicate
 
 * global
