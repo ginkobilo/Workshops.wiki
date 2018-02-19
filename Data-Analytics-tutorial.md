@@ -29,6 +29,7 @@ Python
 - http://blog.yhat.com/posts/stock-data-python.html
 - https://nealcaren.github.io/
 - Heat and Violence in Chicago: https://nbviewer.jupyter.org/github/brianckeegan/WeatherCrime/blob/master/Analysis.ipynb?create=1
+- Sushi Bars and Buffets: Measuring local culture with the Yelp API: https://nealcaren.github.io/sushi_bars.html
 
 Data focused
 - https://www.linkedin.com/pulse/global-trade-network-evolution-gergely-svigruha
