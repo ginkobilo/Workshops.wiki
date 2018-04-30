@@ -2,3 +2,4 @@
 - https://egghead.io/browse/languages
 - https://mybinder.org/
 - https://idea-instructions.com/
+- learn python: https://www.edx.org/course/using-python-research-harvardx-ph526x-0?utm_source=social&utm_medium=partner-marketing&utm_content=twitter-harvardx&utm_campaign=harvardx
