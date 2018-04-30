@@ -1,3 +1,13 @@
+Data Visualization Type Catalogs
+- Classic https://datavizcatalogue.com 
+- Thorough http://datavizproject.com 
+- R https://www.r-graph-gallery.com 
+- Python https://python-graph-gallery.com 
+- FT Vocab http://ft.com/vocabulary 
+- Searched http://visualizationuniverse.com/charts 
+- Tools http://chartmaker.visualisingdata.com 
+- Weird https://xeno.graphics 
+
 - http://flowingdata.com/2017/01/24/one-dataset-visualized-25-ways/
 - http://vizitcards.cond.org/supp/index.html
 - http://www.aviz.fr/~bbach/publicize_vis_2016/
