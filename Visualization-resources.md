@@ -28,6 +28,8 @@ Python
 
 Javascript
 - https://github.com/tensorflow/playground / https://aiexperiments.withgoogle.com/visualizing-high-dimensional-space
+- http://variancecharts.com/
+
 WEBGL
 - https://sanddance.azurewebsites.net/BeachPartyApp/BeachPartyApp.html
 - https://labs.strava.com/heatmap/#6.75/-115.07785/36.56131/hot/all
