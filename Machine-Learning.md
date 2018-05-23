@@ -3,6 +3,7 @@ Python
 - https://www.datacamp.com/community/tutorials/scikit-learn-fake-news#gs.YqFAVdQ
 - https://github.com/AxeldeRomblay/MLBox
 - https://www.kdnuggets.com/2016/05/tpot-python-automating-data-science.html
+- https://github.com/WillKoehrsen/machine-learning-project-walkthrough
 
 H2O
 - https://blog.h2o.ai/2017/06/automatic-machine-learning/
