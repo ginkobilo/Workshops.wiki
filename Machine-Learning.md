@@ -5,6 +5,8 @@ Python
 - https://www.kdnuggets.com/2016/05/tpot-python-automating-data-science.html
 - https://github.com/WillKoehrsen/machine-learning-project-walkthrough
 - https://towardsdatascience.com/a-complete-machine-learning-project-walk-through-in-python-part-two-300f1f8147e2
+- https://github.com/ageron/handson-ml
+
 
 H2O
 - https://blog.h2o.ai/2017/06/automatic-machine-learning/
